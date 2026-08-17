@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Happy Birthday, Megha 🤍</title>
+<meta name="description" content="A little scroll through our story, Megha.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ambient floating petals -->
+<canvas id="petals"></canvas>
+
+<!-- progress thread -->
+<div class="progress-rail"><div class="progress-fill" id="progressFill"></div></div>
+
+<!-- HERO / PARTICLE REVEAL -->
+<section class="hero" id="hero">
+  <div class="glow-follow" id="glowFollow">
+    <div class="hero-glow"></div>
+  </div>
+
+  <div class="reveal-wrap" id="revealWrap">
+    <img id="revealImg" class="reveal-img" src="photos/reveal.jpg" alt="A portrait of Megha, resolving into view">
+    <p class="reveal-caption" id="revealCaption">gathering every little moment&hellip;</p>
+  </div>
+
+  <div class="hero-text" id="heroText">
+    <p class="hero-eyebrow">a little something for</p>
+    <h1 class="hero-name">Megha</h1>
+    <p class="hero-sub">wishing you the happiest birthday, today &amp; always</p>
+  </div>
+
+  <div class="scroll-cue" id="scrollCue">
+    <span>scroll down</span>
+    <div class="scroll-line"><div class="scroll-dot"></div></div>
+  </div>
+</section>
+
+<!-- INTRO NOTE -->
+<section class="intro">
+  <p class="intro-eyebrow">before the pictures</p>
+  <p class="intro-text">We may have become close in a very short time, but the memories we've made together already feel like a lifetime. Here's a little walk through some of my favourites — scroll on, one memory at a time. 🤍</p>
+</section>
+
+<!-- TIMELINE (populated by JS, structure below is fallback/template) -->
+<main class="timeline" id="timeline"></main>
+
+<!-- FINALE -->
+<section class="finale" id="finale">
+  <div class="finale-card">
+    <p class="finale-eyebrow">and finally&hellip;</p>
+    <h2 class="finale-title">Happy Birthday, Megha</h2>
+
+    <div class="finale-text">
+      <p>I honestly don't know where to start, but I just want to say that I'm really glad I met you. Even though we haven't known each other for a very long time, the bond and memories we've built together are really special to me.</p>
+
+      <p>Every conversation, every laugh, and all those random moments we've shared have made our friendship something I truly value. You've always been someone I can talk to comfortably, and I'm genuinely happy to have a best friend like you in my life.</p>
+
+      <p>On your special day, I just want to wish you lots of happiness, success, and good memories. Always believe in yourself and remember my words — you will definitely reach your goal one day. Never give up on what you want, and keep moving forward with the same confidence.</p>
+
+      <p>And for your upcoming journey as a Data Analyst, I hope you achieve everything you're working towards and become really successful in your career. I'll always be happy to see you grow and reach your goals.</p>
+
+      <p>Keep smiling, keep believing in yourself, and make this year one of your best. And yes — let's keep creating many more good memories together! ✨</p>
+    </div>
+
+    <p class="finale-signoff">Wishing you a very, very happiest birthday, Meghana!! 🤍</p>
+
+    <button class="celebrate-btn" id="celebrateBtn">celebrate 🎉</button>
+  </div>
+</section>
+
+<canvas id="confetti"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
